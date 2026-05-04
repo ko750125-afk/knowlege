@@ -41,17 +41,17 @@ export function SearchCommand({ terms }: { terms: Pick<TermListItem, "title" | "
         className="relative h-9 w-full justify-start rounded-[0.5rem] bg-muted/50 text-sm font-normal text-muted-foreground shadow-none sm:pr-12 md:w-40 lg:w-64"
         onClick={() => setOpen(true)}
       >
-        <span className="hidden lg:inline-flex">?? ??...</span>
-        <span className="inline-flex lg:hidden">??...</span>
+        <span className="hidden lg:inline-flex">지식 검색...</span>
+        <span className="inline-flex lg:hidden">검색...</span>
         <kbd className="pointer-events-none absolute right-[0.3rem] top-[0.3rem] hidden h-6 select-none items-center gap-1 rounded border border-border bg-muted px-1.5 font-mono text-[10px] font-medium opacity-100 sm:flex">
-          <span className="text-xs">?</span>K
+          <span className="text-xs">⌘</span>K
         </kbd>
       </Button>
       <CommandDialog open={open} onOpenChange={setOpen}>
-        <CommandInput placeholder="?? ?? ?? ??..." />
+        <CommandInput placeholder="검색어를 입력하세요..." />
         <CommandList>
-          <CommandEmpty>?? ??? ????.</CommandEmpty>
-          <CommandGroup heading="?? ??">
+          <CommandEmpty>결과를 찾지 못했습니다.</CommandEmpty>
+          <CommandGroup heading="위키 문서">
             {terms.map((term) => (
               <CommandItem
                 key={term.slug}

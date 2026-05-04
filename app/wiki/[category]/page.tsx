@@ -43,11 +43,10 @@ export default async function CategoryPage({ params }: Props) {
         </p>
         <h1 className="text-3xl font-bold tracking-tight md:text-4xl">{cfg.labelKo}</h1>
         <p className="max-w-2xl text-muted-foreground">
-          {cfg.labelEn} — AI와 함께 개발할 때 자주 마주치는 용어들입니다. 카드를 눌러 상세 공략을
-          확인하세요.
+          {cfg.labelEn} 분야의 핵심 지식들입니다. AI와 함께 개발하며 자주 마주치는 용어들을 정리했습니다. 카드를 클릭하여 상세 내용을 확인하세요.
         </p>
         <Link href="/" className={buttonVariants({ variant: "outline", size: "sm" })}>
-          ← 마스터 맵으로
+          전체 지식 지도로 돌아가기
         </Link>
       </div>
 

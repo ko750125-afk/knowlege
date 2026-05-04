@@ -20,20 +20,20 @@ export default function HomePage() {
             Vibe Coding Wiki
           </p>
           <h1 className="text-4xl font-bold tracking-tight md:text-5xl">
-            ??? ??
-            <span className="block text-primary">??? ?</span>
+            개발의 모든 것
+            <span className="block text-primary">바이브 코딩 위키</span>
           </h1>
           <p className="text-lg text-muted-foreground md:text-xl">
-            ??? ??? ??? ???, <strong className="text-foreground">AI ???? ??</strong>�
-            <strong className="text-foreground">??? ?</strong>�
-            <strong className="text-foreground">? ? ??</strong>? ???? ????? ??????.
+            가장 현대적이고 효율적인 개발 방식, <strong className="text-foreground">AI 네이티브 코딩</strong>부터
+            <strong className="text-foreground">성공적인 배포</strong>까지
+            <strong className="text-foreground">한 곳에서</strong> 모든 노하우를 확인하세요.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <Link href="/wiki/4-ai-native" className={buttonVariants({ size: "lg" })}>
-              AI ???? ??
+              AI 네이티브 가이드
             </Link>
             <Link href="/wiki/1-source-control" className={buttonVariants({ variant: "outline", size: "lg" })}>
-              GitHub ????
+              GitHub 워크플로우
             </Link>
           </div>
         </div>
@@ -42,13 +42,13 @@ export default function HomePage() {
       <section className="space-y-6">
         <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
           <div>
-            <h2 className="text-2xl font-bold tracking-tight">6? ??? ??</h2>
+            <h2 className="text-2xl font-bold tracking-tight">6개 카테고리 지식</h2>
             <p className="text-muted-foreground">
-              ??? ??? ?? ???? ?? ???? ?????.
+              원하는 분야의 전문 지식을 바로 찾아보세요.
             </p>
           </div>
           <p className="text-sm text-muted-foreground">
-            ? <span className="font-semibold text-foreground">{terms.length}</span>? ??
+            총 <span className="font-semibold text-foreground">{terms.length}</span>개의 용어
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
@@ -60,9 +60,9 @@ export default function HomePage() {
 
       <section className="rounded-2xl border border-dashed border-border bg-muted/20 px-6 py-8 text-center text-sm text-muted-foreground">
         <p>
-          ? ??? <code className="rounded bg-muted px-1.5 py-0.5 text-foreground">content/wiki/?/*.mdx</code>{" "}
-          ??? ??? ?? ?, <code className="rounded bg-muted px-1.5 py-0.5 text-foreground">git push</code>?
-          ?? Vercel? ?????.
+          본 위키는 <code className="rounded bg-muted px-1.5 py-0.5 text-foreground">content/wiki/*/*.mdx</code>{" "}
+          파일을 기반으로 자동 생성되며, <code className="rounded bg-muted px-1.5 py-0.5 text-foreground">git push</code> 시
+          Vercel을 통해 즉시 배포됩니다.
         </p>
       </section>
     </div>

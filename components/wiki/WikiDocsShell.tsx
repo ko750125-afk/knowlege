@@ -96,7 +96,7 @@ export function WikiDocsShell({
               href="/"
               className="text-xs font-medium text-muted-foreground hover:text-foreground"
             >
-              ? ??? ?
+              ← 메인으로 돌아가기
             </Link>
           </div>
           <ScrollArea className="h-[calc(100vh-8rem)]">
@@ -112,19 +112,19 @@ export function WikiDocsShell({
               render={
                 <Button variant="outline" size="sm" className="gap-2">
                   <Menu className="size-4" />
-                  ??
+                  메뉴
                 </Button>
               }
             />
             <SheetContent side="left" className="w-[min(100%,20rem)] p-0">
               <SheetHeader className="border-b border-border p-4 text-left">
-                <SheetTitle className="text-base">?? ??</SheetTitle>
+                <SheetTitle className="text-base">위키 목차</SheetTitle>
                 <Link
                   href="/"
                   className="text-xs font-medium text-muted-foreground hover:text-foreground"
                   onClick={() => setOpen(false)}
                 >
-                  ? ??? ?
+                  ← 메인으로 돌아가기
                 </Link>
               </SheetHeader>
               <ScrollArea className="h-[calc(100vh-6rem)]">
