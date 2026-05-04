@@ -1,0 +1,39 @@
+---
+title: "Firestore"
+slug: "firestore"
+category: "3-backend-db"
+icon: "Files"
+order: 3
+summary: "Firebase의 문서형 NoSQL DB"
+mnemonic: "파이어스토어는 JSON 문서를 수집해 두는 서랍장"
+relatedSlugs: ["firebase", "realtime-database", "json"]
+---
+
+## 한 줄 요약
+
+**Cloud Firestore**는 컬렉션·문서 구조로 데이터를 저장하는 **확장형 NoSQL** 데이터베이스입니다. 쿼리·오프라인 캐시·실시간 리스너가 강점입니다.
+
+## 무엇인가?
+
+문서 단위로 필드를 가지고, 서브컬렉션으로 트리를 표현합니다. 모바일·웹 SDK와 궁합이 좋습니다.
+
+## 언제 쓰나?
+
+- 사용자별 설정·로그·콘텐츠를 **문서 단위**로 빠르게 CRUD할 때  
+- 실시간 동기화가 필요하지만 **복잡한 조인**은 적을 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “쿼리에 복합 인덱스가 필요하면 `firestore.indexes.json` 스니펫도 만들어줘”라고 하면 **배포 단계**까지 연결됩니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 문서 크기·쓰기 빈도·쿼리 비용은 **과금과 직결**입니다. 핫스팟 문서 설계는 피하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: Firestore = **문서 폴더를 실시간으로 구독하는 DB**.
+</MnemonicBox>

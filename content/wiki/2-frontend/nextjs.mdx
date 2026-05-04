@@ -1,0 +1,39 @@
+---
+title: "Next.js"
+slug: "nextjs"
+category: "2-frontend"
+icon: "Cpu"
+order: 1
+summary: "현대 웹 앱의 표준 프레임워크"
+mnemonic: "Next는 라우팅·빌드·배포까지 묶은 풀세트 키트"
+relatedSlugs: ["react", "vercel", "tailwind"]
+---
+
+## 한 줄 요약
+
+**Next.js**는 React 기반으로 **App Router**, 서버 컴포넌트, 이미지 최적화, Route Handler 등을 제공해 **프로덕션 웹앱**을 빠르게 만드는 프레임워크입니다.
+
+## 무엇인가?
+
+파일 기반 라우팅(`app/page.tsx` 등)으로 화면을 나누고, 서버에서 데이터를 가져오거나 정적 생성(SSG)까지 한 레포에서 처리합니다. 실장님 룰의 **기본 스택**과도 잘 맞습니다.
+
+## 언제 쓰나?
+
+- 마케팅 사이트·대시보드·위키처럼 **SEO·성능**이 중요할 때  
+- API Route로 가벼운 백엔드를 같이 둘 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “App Router, Server Component 우선, 클라이언트는 필요한 파일만 `use client`”라고 **제약**을 주면 구조가 안정됩니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 서버/클라 경계를 헷갈리면 `window` 접근 등으로 **런타임 에러**가 납니다. 훅·브라우저 API는 클라 컴포넌트로 격리하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: Next.js = React에 **공장 설비(라우팅·빌드·배포)**를 얹은 완제품 라인.
+</MnemonicBox>

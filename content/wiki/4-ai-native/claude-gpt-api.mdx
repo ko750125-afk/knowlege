@@ -1,0 +1,39 @@
+---
+title: "Claude / GPT API"
+slug: "claude-gpt-api"
+category: "4-ai-native"
+icon: "Bot"
+order: 4
+summary: "내 앱에 LLM 두뇌를 직접 연결"
+mnemonic: "챗 API는 내 서비스에 탑재하는 외장 두뇌"
+relatedSlugs: ["rest-api", "json", "env-variables"]
+---
+
+## 한 줄 요약
+
+**Claude·GPT 등의 API**는 HTTP로 메시지를 보내 **텍스트·도구 호출·구조화 출력**을 받는 상용 LLM 엔드포인트입니다.
+
+## 무엇인가?
+
+서버(Route Handler/FastAPI)에서 키를 숨기고, 클라이언트에는 **토큰화된 결과만** 내려줍니다. 스트리밍·JSON 모드·함수 호출 등 제품 패턴이 다양합니다.
+
+## 언제 쓰나?
+
+- 문서 요약·분류·챗봇·코드 리뷰 어시스트를 **자체 서비스에 넣을 때**  
+- RAG(검색 증강)로 **내 데이터**를 컨텍스트에 붙일 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “시스템 프롬프트는 한국어, 응답은 JSON Schema `zod`로 검증”처럼 **출력 계약**을 명시하세요.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- API 키를 프론트에 두면 **즉시 유출**입니다. 반드시 서버에서 프록시하고 레이트리밋을 걸으세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: LLM API = **HTTP로 부르는 초대형 블랙박스 두뇌**.
+</MnemonicBox>

@@ -1,0 +1,39 @@
+---
+title: "Webhooks"
+slug: "webhooks"
+category: "5-api-auth"
+icon: "Webhook"
+order: 4
+summary: "이벤트 발생 시 내 서버로 자동 POST"
+mnemonic: "웹훅은 상대방이 내 벨을 눌러주는 역방향 API"
+relatedSlugs: ["rest-api", "json", "vercel"]
+---
+
+## 한 줄 요약
+
+**Webhook**은 결제 완료·배포 성공·GitHub PR 생성처럼 **사건이 생겼을 때** 상대 서비스가 내가 지정한 URL로 **HTTP 요청을 밀어 넣는** 방식입니다.
+
+## 무엇인가?
+
+폴링(주기적 조회) 대신 **푸시**로 상태 변화를 전달해 지연과 비용을 줄입니다. 시그니처 헤더로 위조 요청을 막는 것이 일반적입니다.
+
+## 언제 쓰나?
+
+- CI/CD·결제·이슈 트래킹과 **내 백엔드를 연결**할 때  
+- 서버리스 함수를 **이벤트 드리븐**으로 깨울 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “raw body로 서명 검증하고, 멱등 키 헤더 처리까지”라고 하면 **이중 처리** 방어가 들어갑니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 검증 없이 Webhook을 받으면 **누구나 이벤트를 위조**할 수 있습니다. 공식 문서의 서명 방식을 구현하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: Webhook = **“일어났어!”라고 상대가 내 문으로 달려와 알려주기**.
+</MnemonicBox>

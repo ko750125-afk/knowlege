@@ -1,101 +1,70 @@
-import Image from "next/image";
+import Link from "next/link";
 
-export default function Home() {
+import { CategoryCard } from "@/components/wiki/CategoryCard";
+import { CATEGORIES } from "@/lib/categories";
+import { getAllTerms } from "@/lib/mdx";
+import { Button } from "@/components/ui/button";
+
+export default function HomePage() {
+  const terms = getAllTerms();
+  const counts = CATEGORIES.map((c) => ({
+    ...c,
+    count: terms.filter((t) => t.category === c.id).length,
+  }));
+
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="mx-auto max-w-[1600px] space-y-12 px-4 py-10 md:px-6 md:py-14">
+      <section className="relative overflow-hidden rounded-3xl border border-border/80 bg-gradient-to-br from-primary/10 via-background to-violet-500/5 px-6 py-10 md:px-10 md:py-14">
+        <div className="relative z-10 max-w-3xl space-y-4">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+            Vibe Coding Wiki
+          </p>
+          <h1 className="text-4xl font-bold tracking-tight md:text-5xl">
+            바이브 코딩
+            <span className="block text-primary">마스터 맵</span>
+          </h1>
+          <p className="text-lg text-muted-foreground md:text-xl">
+            용어만 외우는 사전이 아니라, <strong className="text-foreground">AI 프롬프트 꿀팁</strong>·
+            <strong className="text-foreground">주의할 점</strong>·
+            <strong className="text-foreground">한 줄 암기</strong>를 쌓아가는 실장님만의 공략집입니다.
+          </p>
+          <div className="flex flex-wrap gap-3 pt-2">
+            <Button asChild size="lg">
+              <Link href="/wiki/4-ai-native">AI 코딩부터 보기</Link>
+            </Button>
+            <Button asChild variant="outline" size="lg">
+              <Link href="/wiki/1-source-control">GitHub 흐름부터</Link>
+            </Button>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </section>
+
+      <section className="space-y-6">
+        <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
+          <div>
+            <h2 className="text-2xl font-bold tracking-tight">6개 축으로 정리</h2>
+            <p className="text-muted-foreground">
+              카드를 누르면 해당 카테고리 용어 목록으로 이동합니다.
+            </p>
+          </div>
+          <p className="text-sm text-muted-foreground">
+            총 <span className="font-semibold text-foreground">{terms.length}</span>개 용어
+          </p>
+        </div>
+        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+          {counts.map((c) => (
+            <CategoryCard key={c.id} category={c} termCount={c.count} />
+          ))}
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-dashed border-border/80 bg-muted/20 px-6 py-8 text-center text-sm text-muted-foreground">
+        <p>
+          새 용어는 <code className="rounded bg-muted px-1.5 py-0.5 text-foreground">content/wiki/…/*.mdx</code>{" "}
+          파일을 복사해 만든 뒤, <code className="rounded bg-muted px-1.5 py-0.5 text-foreground">git push</code>만
+          하면 Vercel에 반영됩니다.
+        </p>
+      </section>
     </div>
   );
 }

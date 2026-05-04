@@ -1,0 +1,39 @@
+---
+title: "React"
+slug: "react"
+category: "2-frontend"
+icon: "Atom"
+order: 2
+summary: "UI를 부품(Component)으로 쪼개는 기초"
+mnemonic: "리액트는 화면을 레고 블록으로 짓는 사고"
+relatedSlugs: ["nextjs", "tailwind", "vite"]
+---
+
+## 한 줄 요약
+
+**React**는 UI를 **컴포넌트** 트리로 표현하고, 상태가 바뀌면 효율적으로 화면을 갱신하는 라이브러리입니다. Next.js도 그 위에서 동작합니다.
+
+## 무엇인가?
+
+JSX로 마크업과 로직을 한 파일에서 다루고, `props`/`state`로 데이터를 흘립니다. 바이브 코딩에서는 AI에게 **“이 컴포넌트의 props 타입과 역할”**을 명확히 적을수록 결과가 좋아집니다.
+
+## 언제 쓰나?
+
+- 인터랙션이 많은 **폼·모달·위젯**을 만들 때  
+- 디자인 시스템 단위로 **재사용 UI**를 쌓을 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “부모는 데이터만 넘기고, 스타일은 Tailwind만”처럼 **역할 분리**를 요구하면 유지보수가 쉬워집니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 거대한 단일 컴포넌트에 모든 상태를 몰아넣으면 **리렌더 폭주**의 지름길입니다. 작게 쪼개세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: React = **UI = f(state)** 를 코드로 쓰는 도구.
+</MnemonicBox>

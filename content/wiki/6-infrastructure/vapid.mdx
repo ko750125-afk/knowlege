@@ -1,0 +1,38 @@
+---
+title: "VAPID"
+slug: "vapid"
+category: "6-infrastructure"
+icon: "Bell"
+order: 3
+summary: "웹 푸시용 서버 키 쌍"
+mnemonic: "바피드는 웹 푸시의 출입증 한 쌍"
+relatedSlugs: ["vercel", "webhooks", "firebase"]
+---
+
+## 한 줄 요약
+
+**VAPID**(Voluntary Application Server Identification)는 웹 푸시를 보낼 때 **어느 서버가 보냈는지** 브라우저·푸시 서비스가 신뢰할 수 있게 하는 **키 쌍(공개/비공개)** 규격입니다.
+
+## 무엇인가?
+
+Service Worker가 구독 정보를 받은 뒤, 서버는 VAPID로 서명된 요청으로 푸시 게이트웨이(FCM 등)와 통신합니다.
+
+## 언제 쓰나?
+
+- PWA·웹앱에서 **브라우저 푸시 알림**을 구현할 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “VAPID 키 생성 스크립트와 `.env` 키 이름 표를 만들어줘”라고 하면 **배포 체크리스트**가 생깁니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 비공개 키는 **서버에만**. 클라이언트 번들에 섞이면 푸시가 악용될 수 있습니다.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: VAPID = **웹 푸시 우편에 찍는 공인 도장 세트**.
+</MnemonicBox>

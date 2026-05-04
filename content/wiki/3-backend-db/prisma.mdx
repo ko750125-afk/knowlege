@@ -1,0 +1,39 @@
+---
+title: "Prisma"
+slug: "prisma"
+category: "3-backend-db"
+icon: "Boxes"
+order: 5
+summary: "타입 안전 ORM + 마이그레이션"
+mnemonic: "프리즈마는 DB를 TypeScript가 읽을 수 있게 번역"
+relatedSlugs: ["supabase", "nextjs", "rest-api"]
+---
+
+## 한 줄 요약
+
+**Prisma**는 스키마 파일로 DB를 정의하고, **타입 안전한 쿼리 클라이언트**와 마이그레이션을 제공하는 ORM 계층입니다.
+
+## 무엇인가?
+
+`schema.prisma`에 모델을 적고 `prisma generate`로 클라이언트를 생성합니다. Next Route Handler나 서버 액션에서 직접 쓰기 좋습니다.
+
+## 언제 쓰나?
+
+- Postgres/MySQL 등에 **엄격한 스키마**를 두고 TS로 CRUD할 때  
+- 마이그레이션을 **코드 리뷰**하고 싶을 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “Prisma + Supabase 연결 문자열 예시, `directUrl`까지”라고 하면 **풀링/마이그레이션** 설정 실수를 줄입니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 서버리스에서 커넥션 폭주가 나기 쉽습니다. **연결 풀러**(예: PgBouncer) 구성을 확인하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: Prisma = **DB 스키마를 TS 타입으로 접착제처럼 붙인다**.
+</MnemonicBox>

@@ -1,0 +1,39 @@
+---
+title: "Repository (저장소)"
+slug: "repository"
+category: "1-source-control"
+icon: "FolderGit2"
+order: 2
+summary: "프로젝트 단위의 Git 폴더 격 공간"
+mnemonic: "레포 하나 = 제품 한 덩어리의 단일 진실 공급원"
+relatedSlugs: ["github", "commit-push", "gitignore"]
+---
+
+## 한 줄 요약
+
+**Repository(레포)**는 Git이 추적하는 파일·커밋 히스토리가 담기는 **프로젝트 단위 상자**입니다. GitHub에서는 이 상자를 클라우드에 올려 공유합니다.
+
+## 무엇인가?
+
+로컬 폴더 하나를 `git init`하거나 GitHub에서 “Create repository”로 만들면, 그 안의 변경이 커밋 단위로 쌓입니다. 모노레포(여러 앱)든 단일 앱이든, **경계를 어디로 둘지**가 유지보수의 시작입니다.
+
+## 언제 쓰나?
+
+- 새 앱을 시작할 때 **레포를 하나** 파고 그 안에서 Next.js 등을 스캐폴딩할 때  
+- 문서 전용·실험용으로 **작은 레포**를 분리할 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “이 워크스페이스를 GitHub 레포 `my-wiki`로 초기화하고, 첫 커밋까지 해줘”라고 하면 원격 URL 연결까지 묶어서 처리하기 쉽습니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 한 레포에 서로 무관한 거대 프로젝트를 우겨 넣으면 **PR·배포·권한**이 꼬입니다. 분리 기준을 먼저 정하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: 레포 = **도면 + 부품 + 조립 기록**이 들어 있는 공구함.
+</MnemonicBox>

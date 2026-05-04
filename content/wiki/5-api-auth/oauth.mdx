@@ -1,0 +1,38 @@
+---
+title: "OAuth"
+slug: "oauth"
+category: "5-api-auth"
+icon: "KeyRound"
+order: 3
+summary: "제3자 로그인·API 위임을 위한 표준 인증 흐름"
+mnemonic: "오오스는 열쇠를 복사하지 않고 임시 패스를 주는 경비"
+relatedSlugs: ["rest-api", "json", "supabase"]
+---
+
+## 한 줄 요약
+
+**OAuth 2.0 / OpenID Connect**는 사용자가 비밀번호를 직접 넘기지 않고도, **구글·카카오** 같은 제공자에게 인증을 맡기고 **토큰**으로 API를 호출하게 하는 표준입니다.
+
+## 무엇인가?
+
+Authorization Code 흐름이 가장 흔합니다. 클라이언트는 `code`를 받고, 서버가 `client_secret`으로 토큰을 교환합니다.
+
+## 언제 쓰나?
+
+- 소셜 로그인·조직 SSO·**API 위임**이 필요할 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “Next.js Route Handler에서 OAuth 콜백 처리, state·PKCE 포함”이라고 하면 **보안 기본기**가 챙겨집니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- `client_secret`은 **절대 브라우저에 노출**하면 안 됩니다. 모바일/SPA는 PKCE 패턴을 검토하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: OAuth = **“이 앱이 내 대신 저 서비스에 물어봐도 돼” 날인**.
+</MnemonicBox>

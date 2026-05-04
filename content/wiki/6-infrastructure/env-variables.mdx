@@ -1,0 +1,39 @@
+---
+title: "Environment Variables (.env)"
+slug: "env-variables"
+category: "6-infrastructure"
+icon: "Lock"
+order: 2
+summary: "API 키와 비밀 설정을 코드 밖에 두기"
+mnemonic: "환경 변수는 앱의 금고 열쇠 꾸러미"
+relatedSlugs: ["vercel", "gitignore", "claude-gpt-api"]
+---
+
+## 한 줄 요약
+
+**환경 변수**는 실행 환경마다 다른 비밀 값(API 키, DB URL 등)을 **코드 밖**에서 주입하는 메커니즘입니다. `.env.local`과 Vercel Project Settings에 저장합니다.
+
+## 무엇인가?
+
+Next.js에서는 `process.env.NEXT_PUBLIC_*`만 브라우저에 노출되고, 나머지는 **서버 전용**입니다. 로컬과 프로덕션 값을 분리합니다.
+
+## 언제 쓰나?
+
+- 외부 API·DB·OAuth 시크릿을 **안전하게** 불러올 때  
+- 스테이징/프로덕션 **엔드포인트를 스위칭**할 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “`NEXT_PUBLIC_` 접두어는 최소화하고, 서버 Route Handler에서만 키를 써줘”라고 하면 **유출 표면**을 줄입니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- `.env` 실파일을 Git에 올리는 순간 **사고**입니다. `.gitignore` + Vercel 대시보드 이중 확인.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: `.env` = **코드는 Git에, 비밀은 환경에**.
+</MnemonicBox>

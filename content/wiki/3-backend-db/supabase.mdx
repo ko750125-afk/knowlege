@@ -1,0 +1,39 @@
+---
+title: "Supabase"
+slug: "supabase"
+category: "3-backend-db"
+icon: "Database"
+order: 2
+summary: "Postgres 기반 오픈소스 백엔드 플랫폼"
+mnemonic: "수파베이스는 SQL을 들고 온 파이어베이스급 플랫폼"
+relatedSlugs: ["prisma", "firebase", "oauth"]
+---
+
+## 한 줄 요약
+
+**Supabase**는 **PostgreSQL**을 중심에 둔 인증·스토리지·실시간·Edge Function을 한 프로젝트에서 제공하는 백엔드 플랫폼입니다.
+
+## 무엇인가?
+
+SQL, Row Level Security, 조인 등 **관계형 모델**이 필요할 때 강합니다. 실장님 룰의 **supabase-apps 단일 프로젝트 + 테이블 prefix** 전략과 잘 맞습니다.
+
+## 언제 쓰나?
+
+- 사용자 데이터를 **RDB로 모델링**해야 할 때  
+- Auth + API를 **빠르게 붙이고** 나중에 확장할 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “테이블명은 `앱이름_table` 규칙, RLS 예시까지”라고 하면 **운영 사고**를 줄입니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- Service Role 키는 **서버에서만**. 클라이언트 번들에 섞이면 즉시 사고입니다.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: Supabase = **Postgres + 인증 + 스토리지를 한 박스에**.
+</MnemonicBox>

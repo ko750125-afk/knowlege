@@ -1,0 +1,39 @@
+---
+title: ".gitignore"
+slug: "gitignore"
+category: "1-source-control"
+icon: "ShieldOff"
+order: 5
+summary: "창고에 올리지 않을 파일 명단"
+mnemonic: "깃이그노어는 보안관의 출입금지 목록"
+relatedSlugs: ["github", "repository", "env-variables"]
+---
+
+## 한 줄 요약
+
+**.gitignore**는 Git이 추적하지 않을 파일 패턴을 적어 두는 설정 파일입니다. **비밀·캐시·빌드 산출물**을 실수로 올리는 것을 막는 첫 방어선입니다.
+
+## 무엇인가?
+
+프로젝트 루트(또는 하위 폴더)에 두고, `node_modules/`, `.env*`, `.next/` 등을 나열합니다. 프레임워크별 템플릿이 기본 `.gitignore`를 제공하는 경우가 많습니다.
+
+## 언제 쓰나?
+
+- 레포를 만들자마자 **스택에 맞는 ignore**를 넣을 때  
+- 새 툴이 생성하는 거대 폴더를 **추적 제외**할 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “Next.js 14 + Turborepo 기준으로 루트 `.gitignore`를 점검하고 빠진 항목을 추가해줘”처럼 **스택 이름**을 주면 빠르게 맞춰 줍니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 이미 커밋된 비밀 파일은 `.gitignore`만으로는 **역사에서 사라지지 않습니다**. 키는 **회전(재발급)**이 정석입니다.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: `.gitignore` = **“이건 창고에 넣지 마” 스티커**.
+</MnemonicBox>

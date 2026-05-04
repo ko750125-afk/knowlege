@@ -1,0 +1,42 @@
+---
+title: "GitHub"
+slug: "github"
+category: "1-source-control"
+icon: "Github"
+order: 1
+summary: "나의 코드 보관소이자 포트폴리오"
+mnemonic: "GitHub은 내 코드의 클라우드 백업창고다"
+relatedSlugs: ["repository", "commit-push", "pull-request"]
+---
+
+## 한 줄 요약
+
+웹에서 Git 저장소를 호스팅하고, 이슈·PR·액션으로 협업까지 한 번에 처리하는 **코드의 본거지**입니다.
+
+## 무엇인가?
+
+로컬에서 `git`으로 관리하던 변경 이력을 **원격 저장소**에 올려 두고, 팀원과 공유하거나 배포 파이프라인(Vercel 등)과 연결합니다. AI가 짠 코드도 결국 여기 올라가야 “내 자산”이 됩니다.
+
+## 언제 쓰나?
+
+- 새 프로젝트를 만들었을 때 **첫 원격 저장소**를 만들고 연결할 때  
+- 포트폴리오로 **공개 레포**를 보여줄 때  
+- PR 리뷰·이슈 트래킹으로 **협업 규칙**을 맞출 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “이 폴더를 GitHub에 새 레포로 올려줘. 레포 이름은 `xxx`, `.gitignore`는 Next.js용으로.”처럼 **레포 이름·스택**을 같이 주면 한 번에 정리됩니다.
+- “초기 커밋 메시지는 `chore: bootstrap from vibe coding`으로 해줘”처럼 **컨벤션**을 박아 두면 이후 히스토리가 깔끔합니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- `.env`, 서비스 계정 JSON, API 키가 들어간 파일은 **절대 커밋 금지**. 먼저 `.gitignore`를 점검하세요.
+- `node_modules`는 기본적으로 무시해야 합니다. 용량 폭탄 + 보안 이슈의 지름길입니다.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: GitHub = 내 코드가 자고 있는 **호텔 스위트** (언제든 초대하고, 배포로 연결한다).
+</MnemonicBox>

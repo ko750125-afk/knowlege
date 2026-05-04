@@ -1,0 +1,39 @@
+---
+title: "Vercel"
+slug: "vercel"
+category: "6-infrastructure"
+icon: "Cloud"
+order: 1
+summary: "Next.js 배포의 종착역에 가까운 호스팅"
+mnemonic: "버셀은 main 브랜치를 세상에 펼쳐주는 스위치"
+relatedSlugs: ["nextjs", "env-variables", "webhooks"]
+---
+
+## 한 줄 요약
+
+**Vercel**은 GitHub와 연결해 **프리뷰·프로덕션 배포**를 자동화하고, Edge/Serverless 함수·환경변수·도메인을 한곳에서 관리하는 호스팅 플랫폼입니다.
+
+## 무엇인가?
+
+`git push`만으로 빌드·배포 파이프라인이 돌아가고, PR마다 **프리뷰 URL**이 생깁니다. Next.js와 궁합이 매우 좋습니다.
+
+## 언제 쓰나?
+
+- Next 기반 위키·앱을 **빠르게 공개**할 때  
+- 팀이 **프리뷰로 리뷰**하는 워크플로를 만들 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “Vercel 빌드에서 `output`/`images` 설정을 점검해줘”라고 하면 **Next 설정 누락**을 줄입니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 서버리스 실행 시간·외부 API 호출 비용은 **합산**됩니다. 장시간 작업은 백그라운드 큐를 검토하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: Vercel = **GitHub의 main 브랜치를 URL로 바꿔 주는 공장**.
+</MnemonicBox>

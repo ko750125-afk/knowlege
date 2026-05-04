@@ -1,0 +1,38 @@
+---
+title: "JSON"
+slug: "json"
+category: "5-api-auth"
+icon: "Brackets"
+order: 2
+summary: "데이터를 주고받는 경량 텍스트 형식"
+mnemonic: "JSON은 프로그램끼리 대화할 때 쓰는 표준 말투"
+relatedSlugs: ["rest-api", "webhooks", "firebase"]
+---
+
+## 한 줄 요약
+
+**JSON**(JavaScript Object Notation)은 키-값과 배열로 구조화된 데이터를 **텍스트**로 표현하는 형식입니다. 웹 API의 사실상 표준입니다.
+
+## 무엇인가?
+
+브라우저·서버·모바일 대부분이 읽고 쓸 수 있어 **직렬화**에 널리 쓰입니다. TypeScript와 함께 쓰면 `zod` 등으로 **런타임 검증**을 붙이기 좋습니다.
+
+## 언제 쓰나?
+
+- REST 응답·웹훅 페이로드·환경설정(JSON 파일) 등 **구조화 데이터 교환**에  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “응답 타입을 TS interface + zod schema로 같이 생성해줘”라고 하면 **계약과 검증**이 동시에 생깁니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- `Date`·`BigInt` 등은 JSON에 **네이티브 타입이 없습니다**. 문자열/숫자 규약을 팀에서 통일하세요.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: JSON = **중괄호로 짠 작은 표**.
+</MnemonicBox>

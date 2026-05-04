@@ -1,0 +1,40 @@
+---
+title: "Commit & Push"
+slug: "commit-push"
+category: "1-source-control"
+icon: "Upload"
+order: 3
+summary: "변경을 기록하고 원격 창고에 올리기"
+mnemonic: "커밋은 일기, 푸시는 택배 발송"
+relatedSlugs: ["github", "repository", "pull-request"]
+---
+
+## 한 줄 요약
+
+**Commit**은 로컬에 “의미 있는 변경 묶음”을 기록하는 일이고, **Push**는 그 기록을 GitHub 같은 원격에 **업로드**하는 일입니다.
+
+## 무엇인가?
+
+스테이징(`git add`) → 커밋(`git commit`)으로 스냅샷을 남기고, `git push`로 원격 브랜치를 갱신합니다. 바이브 코딩에서는 AI가 고친 뒤 **내가 메시지와 범위를 정리**하는 습관이 품질을 좌우합니다.
+
+## 언제 쓰나?
+
+- 기능 단위·버그픽스 단위로 **작은 커밋**을 쌓을 때  
+- PR 올리기 전에 원격에 브랜치를 **미리 밀어** 둘 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “방금 변경분만 스테이징하고, 커밋 메시지는 conventional commits로 `feat: ...` 형식으로 작성해줘”라고 하면 팀 규칙에 맞추기 쉽습니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 커밋 전에 `git status`로 **의도치 않은 파일**(환경변수, 빌드 산출물)이 섞였는지 꼭 확인하세요.
+- `force push`는 팀 브랜치에서 **특히 신중**해야 합니다.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: 커밋 = **사진 찍기**, 푸시 = **클라우드에 업로드**.
+</MnemonicBox>

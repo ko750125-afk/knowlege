@@ -1,0 +1,39 @@
+---
+title: "Realtime Database"
+slug: "realtime-database"
+category: "3-backend-db"
+icon: "Radio"
+order: 4
+summary: "JSON 트리 기반 초저지연 실시간 DB"
+mnemonic: "리얼타임 DB는 거대한 JSON 하나를 같이 편집"
+relatedSlugs: ["firebase", "firestore", "webhooks"]
+---
+
+## 한 줄 요약
+
+**Firebase Realtime Database**는 **JSON 트리** 하나를 여러 클라이언트가 동시에 구독·갱신하는 데 최적화된 실시간 저장소입니다.
+
+## 무엇인가?
+
+채팅·Presence·간단한 협업 상태처럼 **낮은 지연**이 중요할 때 전통적으로 선택됩니다. Firestore와 트레이드오프가 있으니 신규 프로젝트는 요구사항을 비교하세요.
+
+## 언제 쓰나?
+
+- 초간단 **채팅/라이브 카운터**를 빠르게 붙일 때  
+- 클라이언트가 직접 리스너로 **상태 동기화**할 때  
+
+<TipBox>
+**AI한테 시킬 때 꿀팁**
+
+- “데이터를 평탄하게(flatten) 설계하고, 보안 규칙 예시를 보여줘”라고 하면 **트리 과다중첩**을 줄일 수 있습니다.
+</TipBox>
+
+<WarningBox>
+**주의할 점**
+
+- 깊은 트리 + 잦은 업데이트는 **잠금 경합**과 비용 이슈로 이어질 수 있습니다.
+</WarningBox>
+
+<MnemonicBox>
+**한 줄 암기**: Realtime DB = **모두가 같은 JSON 줄기를 잡고 흔든다**.
+</MnemonicBox>
