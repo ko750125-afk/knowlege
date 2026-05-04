@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { TermCard } from "@/components/wiki/TermCard";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { CATEGORIES, getCategoryConfig, isCategoryId } from "@/lib/categories";
 import { getTermsByCategory } from "@/lib/mdx";
 
@@ -46,9 +46,9 @@ export default async function CategoryPage({ params }: Props) {
           {cfg.labelEn} — AI와 함께 개발할 때 자주 마주치는 용어들입니다. 카드를 눌러 상세 공략을
           확인하세요.
         </p>
-        <Button variant="outline" size="sm" asChild>
-          <Link href="/">← 마스터 맵으로</Link>
-        </Button>
+        <Link href="/" className={buttonVariants({ variant: "outline", size: "sm" })}>
+          ← 마스터 맵으로
+        </Link>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">

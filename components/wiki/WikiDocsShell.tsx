@@ -96,7 +96,8 @@ export function WikiDocsShell({
               href="/"
               className="text-xs font-medium text-muted-foreground hover:text-foreground"
             >
-              ??마스??�?            </Link>
+              ? ??? ?
+            </Link>
           </div>
           <ScrollArea className="h-[calc(100vh-8rem)]">
             <NavInner />
@@ -107,21 +108,24 @@ export function WikiDocsShell({
       <div className="min-w-0 flex-1">
         <div className="mb-4 flex items-center justify-between gap-2 md:hidden">
           <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger asChild>
-              <Button variant="outline" size="sm" className="gap-2">
-                <Menu className="size-4" />
-                목차
-              </Button>
-            </SheetTrigger>
+            <SheetTrigger
+              render={
+                <Button variant="outline" size="sm" className="gap-2">
+                  <Menu className="size-4" />
+                  ??
+                </Button>
+              }
+            />
             <SheetContent side="left" className="w-[min(100%,20rem)] p-0">
               <SheetHeader className="border-b border-border p-4 text-left">
-                <SheetTitle className="text-base">?�키 목차</SheetTitle>
+                <SheetTitle className="text-base">?? ??</SheetTitle>
                 <Link
                   href="/"
                   className="text-xs font-medium text-muted-foreground hover:text-foreground"
                   onClick={() => setOpen(false)}
                 >
-                  ??마스??�?                </Link>
+                  ? ??? ?
+                </Link>
               </SheetHeader>
               <ScrollArea className="h-[calc(100vh-6rem)]">
                 <NavInner onNavigate={() => setOpen(false)} />

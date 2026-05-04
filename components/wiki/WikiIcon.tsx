@@ -13,7 +13,7 @@ export function WikiIcon({
   if (!name) {
     return <LucideIcons.BookOpen className={cn("size-5", className)} aria-hidden />;
   }
-  const Icon = (LucideIcons as Record<string, LucideIcon | undefined>)[name];
+  const Icon = (LucideIcons as unknown as Record<string, LucideIcon | undefined>)[name];
   if (!Icon) {
     return <LucideIcons.CircleHelp className={cn("size-5", className)} aria-hidden />;
   }

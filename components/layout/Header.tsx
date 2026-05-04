@@ -1,8 +1,9 @@
 import Link from "next/link";
 
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { SearchCommand } from "@/components/wiki/SearchCommand";
+import { cn } from "@/lib/utils";
 import { getAllTerms } from "@/lib/mdx";
 
 export function Header() {
@@ -18,18 +19,19 @@ export function Header() {
       <div className="mx-auto flex h-14 max-w-[1600px] items-center justify-between gap-4 px-4 md:px-6">
         <div className="flex items-center gap-3 min-w-0">
           <Link href="/" className="truncate font-semibold tracking-tight">
-            <span className="text-foreground">바이�?코딩 ?�키</span>
+            <span className="text-foreground">??? ?? ??</span>
             <span className="ml-2 hidden text-muted-foreground text-sm font-normal sm:inline">
-              마스??�?            </span>
+              ??? ?
+            </span>
           </Link>
         </div>
         <div className="flex shrink-0 items-center gap-2">
           <div className="w-full flex-1 md:w-auto md:flex-none">
             <SearchCommand terms={terms} />
           </div>
-          <Button variant="ghost" size="sm" asChild className="hidden sm:inline-flex">
-            <Link href="/wiki/4-ai-native">AI 코딩부??/Link>
-          </Button>
+          <Link href="/wiki/4-ai-native" className={cn(buttonVariants({ variant: "ghost", size: "sm" }), "hidden sm:inline-flex")}>
+            AI ????
+          </Link>
           <ThemeToggle />
         </div>
       </div>

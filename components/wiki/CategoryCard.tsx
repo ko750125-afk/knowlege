@@ -27,7 +27,7 @@ export function CategoryCard({
               {category.emoji}
             </span>
             <span className="rounded-full bg-muted/80 px-2 py-0.5 text-xs font-medium text-muted-foreground">
-              {termCount}Í∞??©Ïñ¥
+              {termCount}? ??
             </span>
           </div>
           <CardTitle className="text-lg leading-snug group-hover:text-primary">
@@ -38,7 +38,7 @@ export function CategoryCard({
           </CardDescription>
         </CardHeader>
         <CardContent className="text-sm text-muted-foreground">
-          Ïπ¥ÌÖåÍ≥†Î¶¨Î°??¥Îèô???©Ïñ¥ Ïπ¥ÎìúÎ•??ºÏ≥ê Î≥¥ÏÑ∏??
+          ????? ??? ?? ??? ?? ???.
         </CardContent>
       </Card>
     </Link>
