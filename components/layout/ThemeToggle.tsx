@@ -16,7 +16,7 @@ export function ThemeToggle() {
 
   if (!mounted) {
     return (
-      <Button variant="ghost" size="icon" className="size-9" aria-label="테마 전환">
+      <Button variant="ghost" size="icon" className="size-9" aria-label="?�마 ?�환">
         <Sun className="size-4 opacity-0" />
       </Button>
     );
@@ -30,7 +30,7 @@ export function ThemeToggle() {
       variant="ghost"
       size="icon"
       className="size-9"
-      aria-label={isDark ? "라이트 모드로 전환" : "다크 모드로 전환"}
+      aria-label={isDark ? "?�이??모드�??�환" : "?�크 모드�??�환"}
       onClick={() => setTheme(isDark ? "light" : "dark")}
     >
       {isDark ? <Sun className="size-4" /> : <Moon className="size-4" />}

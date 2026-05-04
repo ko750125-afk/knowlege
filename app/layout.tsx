@@ -19,11 +19,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "바이브 코딩 위키 · 마스터 맵",
-    template: "%s · 바이브 코딩 위키",
+    default: "바이�?코딩 ?�키 · 마스??�?,
+    template: "%s · 바이�?코딩 ?�키",
   },
   description:
-    "바이브 코딩에 쓰는 용어·도구·배포 흐름을 한곳에 모은 실무형 위키. AI 프롬프트 꿀팁과 주의점을 함께 기록합니다.",
+    "바이�?코딩???�는 ?�어·?�구·배포 ?�름???�곳??모�? ?�무???�키. AI ?�롬?�트 꿀?�과 주의?�을 ?�께 기록?�니??",
 };
 
 export default function RootLayout({

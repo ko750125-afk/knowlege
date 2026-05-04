@@ -22,9 +22,9 @@ export function RelatedTerms({
   if (!unique.length) return null;
 
   return (
-    <div className="rounded-xl border border-border/80 bg-card/50 p-4">
+    <div className="rounded-xl border border-border bg-card/50 p-4">
       <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-        함께 보면 좋은 용어
+        ?�께 보면 좋�? ?�어
       </p>
       <ul className="space-y-2 text-sm">
         {unique.map((t) => (

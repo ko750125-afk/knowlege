@@ -95,7 +95,7 @@
 
 /* MDX / rehype-pretty-code */
 .wiki-prose pre[data-theme] {
-  @apply overflow-x-auto rounded-xl border border-border/80 bg-muted/30 p-4 text-sm;
+  @apply overflow-x-auto rounded-xl border border-border bg-muted/30 p-4 text-sm;
 }
 
 .wiki-prose code[data-line-numbers] {

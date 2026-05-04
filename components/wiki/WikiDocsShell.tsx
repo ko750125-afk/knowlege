@@ -90,14 +90,13 @@ export function WikiDocsShell({
   return (
     <div className="mx-auto flex w-full max-w-[1600px] gap-6 px-4 pb-16 pt-6 md:px-6">
       <aside className="hidden w-64 shrink-0 md:block">
-        <div className="sticky top-16 max-h-[calc(100vh-5rem)] rounded-xl border border-border/80 bg-card/40">
+        <div className="sticky top-16 max-h-[calc(100vh-5rem)] rounded-xl border border-border bg-card/40">
           <div className="border-b border-border/60 px-3 py-2">
             <Link
               href="/"
               className="text-xs font-medium text-muted-foreground hover:text-foreground"
             >
-              ← 마스터 맵
-            </Link>
+              ??마스??�?            </Link>
           </div>
           <ScrollArea className="h-[calc(100vh-8rem)]">
             <NavInner />
@@ -116,14 +115,13 @@ export function WikiDocsShell({
             </SheetTrigger>
             <SheetContent side="left" className="w-[min(100%,20rem)] p-0">
               <SheetHeader className="border-b border-border p-4 text-left">
-                <SheetTitle className="text-base">위키 목차</SheetTitle>
+                <SheetTitle className="text-base">?�키 목차</SheetTitle>
                 <Link
                   href="/"
                   className="text-xs font-medium text-muted-foreground hover:text-foreground"
                   onClick={() => setOpen(false)}
                 >
-                  ← 마스터 맵
-                </Link>
+                  ??마스??�?                </Link>
               </SheetHeader>
               <ScrollArea className="h-[calc(100vh-6rem)]">
                 <NavInner onNavigate={() => setOpen(false)} />

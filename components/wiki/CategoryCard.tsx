@@ -15,7 +15,7 @@ export function CategoryCard({
     <Link href={`/wiki/${category.id}`} className="group block h-full">
       <Card
         className={cn(
-          "h-full overflow-hidden border-border/80 bg-gradient-to-br transition-all duration-300",
+          "h-full overflow-hidden border-border bg-gradient-to-br transition-all duration-300",
           "hover:-translate-y-1 hover:shadow-lg hover:ring-2",
           category.accentRing,
           category.gradient,
@@ -27,7 +27,7 @@ export function CategoryCard({
               {category.emoji}
             </span>
             <span className="rounded-full bg-muted/80 px-2 py-0.5 text-xs font-medium text-muted-foreground">
-              {termCount}개 용어
+              {termCount}�??�어
             </span>
           </div>
           <CardTitle className="text-lg leading-snug group-hover:text-primary">
@@ -38,7 +38,7 @@ export function CategoryCard({
           </CardDescription>
         </CardHeader>
         <CardContent className="text-sm text-muted-foreground">
-          카테고리로 이동해 용어 카드를 펼쳐 보세요.
+          카테고리�??�동???�어 카드�??�쳐 보세??
         </CardContent>
       </Card>
     </Link>

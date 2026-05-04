@@ -30,8 +30,8 @@ export function TableOfContents() {
   if (items.length === 0) return null;
 
   return (
-    <nav className="text-sm" aria-label="이 페이지 목차">
-      <p className="mb-2 font-semibold text-muted-foreground">이 페이지</p>
+    <nav className="text-sm" aria-label="???�이지 목차">
+      <p className="mb-2 font-semibold text-muted-foreground">???�이지</p>
       <ul className="space-y-1.5 border-l border-border pl-3">
         {items.map((it) => (
           <li

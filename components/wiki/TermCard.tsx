@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 export function TermCard({ term, className }: { term: TermListItem; className?: string }) {
   return (
     <Link href={`/wiki/${term.category}/${term.slug}`} className={cn("group block h-full", className)}>
-      <Card className="h-full border-border/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
+      <Card className="h-full border-border transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
         <CardHeader className="flex flex-row items-start gap-3 space-y-0">
           <div className="mt-0.5 rounded-lg bg-muted p-2 text-muted-foreground group-hover:bg-primary/10 group-hover:text-primary">
             <WikiIcon name={term.icon} className="size-5" />
