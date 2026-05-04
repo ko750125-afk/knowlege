@@ -13,7 +13,7 @@ export function TermHeader({ term }: { term: TermListItem }) {
           <h1 className="text-3xl font-bold tracking-tight md:text-4xl">{term.title}</h1>
           <p className="text-lg text-muted-foreground">{term.summary}</p>
           <p className="rounded-lg border border-violet-500/30 bg-violet-500/5 px-3 py-2 text-sm font-medium text-violet-900 dark:text-violet-100">
-            ??ì¤??”ê¸°: {term.mnemonic}
+            ? ? ??: {term.mnemonic}
           </p>
         </div>
       </div>

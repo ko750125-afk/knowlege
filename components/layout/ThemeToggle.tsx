@@ -16,7 +16,7 @@ export function ThemeToggle() {
 
   if (!mounted) {
     return (
-      <Button variant="ghost" size="icon" className="size-9" aria-label="?Œë§ˆ ?„í™˜">
+      <Button variant="ghost" size="icon" className="size-9" aria-label="?? ??">
         <Sun className="size-4 opacity-0" />
       </Button>
     );
@@ -30,7 +30,7 @@ export function ThemeToggle() {
       variant="ghost"
       size="icon"
       className="size-9"
-      aria-label={isDark ? "?¼ì´??ëª¨ë“œë¡??„í™˜" : "?¤í¬ ëª¨ë“œë¡??„í™˜"}
+      aria-label={isDark ? "??? ??? ??" : "?? ??? ??"}
       onClick={() => setTheme(isDark ? "light" : "dark")}
     >
       {isDark ? <Sun className="size-4" /> : <Moon className="size-4" />}

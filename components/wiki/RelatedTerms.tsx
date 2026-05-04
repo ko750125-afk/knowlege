@@ -24,7 +24,7 @@ export function RelatedTerms({
   return (
     <div className="rounded-xl border border-border bg-card/50 p-4">
       <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-        ?¨ê»˜ ë³´ë©´ ì¢‹ì? ?©ì–´
+        ?? ?? ?? ??
       </p>
       <ul className="space-y-2 text-sm">
         {unique.map((t) => (
