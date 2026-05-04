@@ -95,7 +95,8 @@
 
 /* MDX / rehype-pretty-code */
 .wiki-prose pre[data-theme] {
-  @apply overflow-x-auto rounded-xl border border-border bg-muted/30 p-4 text-sm;
+  @apply overflow-x-auto rounded-xl border border-border p-4 text-sm;
+  background-color: color-mix(in srgb, var(--muted), transparent 70%);
 }
 
 .wiki-prose code[data-line-numbers] {
@@ -103,5 +104,5 @@
 }
 
 .wiki-prose [data-highlighted-line] {
-  @apply bg-primary/10;
+  background-color: color-mix(in srgb, var(--primary), transparent 90%);
 }
